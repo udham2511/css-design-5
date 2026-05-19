@@ -1,0 +1,340 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+}
+
+a {
+  text-decoration: none;
+}
+
+main {
+  width: 100%;
+  height: 100%;
+
+  padding: 20px;
+}
+
+#hero-section {
+  color: white;
+  height: 100%;
+  background: url("https://images.unsplash.com/photo-1518173946687-a4c8892bbd9f?q=80&w=1887&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  text-transform: uppercase;
+}
+
+#hero-section nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 30px 16px;
+}
+
+#hero-section nav i {
+  font-size: 20px;
+  display: none;
+}
+
+#hero-section nav ul {
+  display: flex;
+  font-size: 20px;
+  gap: 30px;
+}
+
+#hero-section nav ul li {
+  list-style: none;
+}
+
+#hero-section nav ul li a {
+  color: white;
+  transition: all 0.5s;
+}
+
+#hero-section nav ul li a:hover {
+  text-decoration: underline;
+}
+
+#hero-section nav ul li:nth-child(3) a {
+  border: 2px solid white;
+  padding: 10px 20px;
+}
+
+#hero-section nav ul li:nth-child(3) a:hover {
+  background-color: white;
+  color: black;
+}
+
+#hero-section .container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  height: 100%;
+}
+
+#hero-section .container h1 {
+  font-size: 8rem;
+}
+
+#hero-section .container p {
+  font-size: 24px;
+  font-weight: 600;
+  position: relative;
+  display: flex;
+  justify-content: center;
+}
+
+#hero-section .container p::after {
+  content: "";
+  width: 10%;
+  height: 6px;
+  position: absolute;
+  background-color: white;
+  top: 42px;
+}
+
+#article-section {
+  width: 100%;
+  height: 100%;
+  background-color: #f5f7f6;
+  margin-top: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#article-section > div {
+  width: 100%;
+  height: 100%;
+}
+
+#article-section h1 {
+  text-transform: uppercase;
+  text-align: center;
+  font-size: 3rem;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+#article-section h1::after {
+  content: "";
+  width: 10%;
+  height: 4px;
+  position: absolute;
+  background-color: black;
+  top: 70px;
+}
+
+#article-section .container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+#article-section .container .card {
+  width: 30%;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  box-shadow: 0px 0px 12px 12px rgba(0, 0, 0, 0.189);
+}
+
+#article-section .container .card .img-container {
+  width: 100%;
+  height: 14rem;
+}
+
+#article-section .container .card:nth-child(1) .img-container {
+  background: url("https://images.unsplash.com/photo-1511936606692-5e0d73f6b638?q=80&w=1935&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+  background-size: cover;
+}
+
+#article-section .container .card:nth-child(2) .img-container {
+  background: url("https://images.unsplash.com/photo-1624817670169-57a1245cf3f1?q=80&w=1965&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+  background-size: cover;
+  background-position: center;
+}
+
+#article-section .container .card:nth-child(3) .img-container {
+  background: url("https://images.unsplash.com/photo-1536431311719-398b6704d4cc?q=80&w=1887&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+  background-size: cover;
+  background-position: center;
+}
+
+#article-section .container .card .content {
+  width: 100%;
+  height: 17rem;
+  display: flex;
+  align-items: center;
+  padding: 19px;
+  flex-direction: column;
+  justify-content: center;
+}
+
+#article-section .container .card .content p {
+  text-align: center;
+  font-weight: 500;
+}
+
+#about {
+  width: 100%;
+  height: 100%;
+  margin-top: 20px;
+  display: flex;
+}
+
+#about div {
+  height: 100%;
+  width: 50%;
+}
+
+#about .img-container {
+  background: url("https://images.unsplash.com/photo-1621849400072-f554417f7051?q=80&w=1887&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+  background-size: cover;
+}
+
+#about .content {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 8rem;
+  align-items: center;
+}
+
+#about .content h2 {
+  font-size: 4rem;
+  font-weight: 400;
+  position: relative;
+  display: flex;
+  justify-content: center;
+}
+
+#about .content h2::after {
+  content: "";
+  width: 40%;
+  height: 4px;
+  position: absolute;
+  background-color: black;
+  top: 90px;
+}
+
+#about .content p {
+  font-weight: 500;
+  font-size: 20px;
+  padding: 10px;
+  text-align: center;
+}
+
+#subscribe {
+  width: 100%;
+  background-color: rgb(245 247 246);
+  margin-top: 20px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+#subscribe h1 {
+  text-transform: uppercase;
+  font-size: 3rem;
+}
+
+#subscribe p {
+  font-size: 20px;
+  font-weight: 500;
+}
+
+#subscribe input {
+  padding: 10px 60px;
+  border: none;
+  font-size: 18px;
+}
+
+#subscribe button {
+  text-transform: uppercase;
+  padding: 5px 20px;
+  font-weight: 500;
+  border: 1px solid black;
+  cursor: pointer;
+  transition: all 0.1s;
+}
+
+#subscribe button:hover {
+  background: black;
+  color: white;
+}
+
+footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 5rem 10rem;
+}
+
+footer .icons {
+  font-size: 2rem;
+}
+
+footer .links {
+  font-weight: 500;
+  display: flex;
+  gap: 20px;
+}
+
+footer .links a {
+  color: black;
+}
+
+@media screen and (max-width: 990px) {
+  #hero-section nav i {
+    display: block;
+  }
+
+  #hero-section nav ul {
+    display: none;
+  }
+
+  #article-section {
+    height: max-content;
+  }
+
+  #article-section .container {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  #article-section .container .card {
+    width: 100%;
+  }
+
+  #about {
+    flex-direction: column;
+  }
+
+  #about div {
+    width: 100%;
+    height: 50%;
+  }
+
+  footer {
+    flex-direction: column-reverse;
+  }
+  footer .links {
+    flex-direction: column;
+  }
+}
